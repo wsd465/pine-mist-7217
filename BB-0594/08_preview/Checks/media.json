@@ -1,0 +1,117 @@
+{
+  "video": [
+    {
+      "path": "07_output/PineMist_60s_1080p24.mp4",
+      "frames": 1440,
+      "seconds": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "27f23c555aff6681e7a2de74d8346801be24dfc42f933309a9ea095aff852aed"
+    },
+    {
+      "path": "08_preview/PineMist_60s_review.mp4",
+      "frames": 1440,
+      "seconds": 60,
+      "resolution": [
+        1280,
+        720
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "230382acefc3715f538786eeffd9157cc1759ee55f825e36a6483cdd4ffcc42b"
+    },
+    {
+      "path": "08_preview/SH010_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "7e3829ab427d739fc8afe112f2c1dd8e03dd28d0da320276deee26a12e4f053d"
+    },
+    {
+      "path": "08_preview/SH020_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "cbaf88005f75053391f0df79914b1a367db8a84bbb3fc77a2853cfc782ff4ed0"
+    },
+    {
+      "path": "08_preview/SH030_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "965e8aa335245f7f62f77441531a698e4f670d9dfa5acfa2795470ab816fbc06"
+    },
+    {
+      "path": "08_preview/SH040_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "4d5c5513504b706b7b56cbc5a3f545bf7ece4ad2acf5cba6f25e6b0a765a4396"
+    },
+    {
+      "path": "08_preview/SH050_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "267be849267c5ceb1b9cafe3b9dee09178699e90c45e891781b19c62f35699fe"
+    },
+    {
+      "path": "08_preview/SH060_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "d242a309554c8e0f2ec64b028112d000c5929709cdb1816db48cbb54033762d7"
+    }
+  ],
+  "min_luma": 55.69465255737305,
+  "max_luma": 171.4938201904297,
+  "black_frames": 0,
+  "max_in_shot_delta": 11.674930572509766,
+  "audio_correlation": 0.9999736462733566,
+  "light_change": 32.09853,
+  "roughness_change": 4.95256,
+  "rerender_max_mae": 0.03623,
+  "vse_max_mae": 0.3266
+}

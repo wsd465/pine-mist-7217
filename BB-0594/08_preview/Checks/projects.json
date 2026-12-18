@@ -1,0 +1,212 @@
+[
+  {
+    "shot": "SH010",
+    "objects": 159,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera",
+    "unique_camera_matrices": 239,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      0.05999999865889549,
+      0.06094594672322273
+    ],
+    "lid_peak_offset": 0,
+    "lid_return": -0.0,
+    "min_gold_clearance": -0.0,
+    "orbit_degrees": 360.00001,
+    "strip_x_1_60_120_180_240": [
+      -3.7,
+      -1.8732,
+      -0.0155,
+      1.8423,
+      3.7
+    ],
+    "edge_margin": 0.06099,
+    "dependencies": [],
+    "output": "//../04_render/SH010/"
+  },
+  {
+    "shot": "SH020",
+    "objects": 159,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera",
+    "unique_camera_matrices": 240,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      0.05999999865889549,
+      0.06094594672322273
+    ],
+    "lid_peak_offset": 0,
+    "lid_return": -0.0,
+    "min_gold_clearance": -0.0,
+    "orbit_degrees": 0.0,
+    "strip_x_1_60_120_180_240": [
+      -2.95,
+      -2.0119,
+      -1.0579,
+      -0.104,
+      0.85
+    ],
+    "edge_margin": null,
+    "dependencies": [],
+    "output": "//../04_render/SH020/"
+  },
+  {
+    "shot": "SH030",
+    "objects": 159,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera",
+    "unique_camera_matrices": 240,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      0.05999999865889549,
+      0.06094594672322273
+    ],
+    "lid_peak_offset": 0,
+    "lid_return": -0.0,
+    "min_gold_clearance": -0.0,
+    "orbit_degrees": 0.0,
+    "strip_x_1_60_120_180_240": [
+      -2.06,
+      -1.3169,
+      -0.5613,
+      0.1944,
+      0.95
+    ],
+    "edge_margin": null,
+    "dependencies": [],
+    "output": "//../04_render/SH030/"
+  },
+  {
+    "shot": "SH040",
+    "objects": 159,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera",
+    "unique_camera_matrices": 240,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      0.05999999865889549,
+      0.06094594672322273
+    ],
+    "lid_peak_offset": 0,
+    "lid_return": -0.0,
+    "min_gold_clearance": -0.0,
+    "orbit_degrees": 0.0,
+    "strip_x_1_60_120_180_240": [
+      -0.02,
+      0.57,
+      1.17,
+      1.77,
+      2.37
+    ],
+    "edge_margin": null,
+    "dependencies": [],
+    "output": "//../04_render/SH040/"
+  },
+  {
+    "shot": "SH050",
+    "objects": 160,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera",
+    "unique_camera_matrices": 240,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      0.05999999865889549,
+      0.06094594672322273
+    ],
+    "lid_peak_offset": 0.108,
+    "lid_return": -0.0,
+    "min_gold_clearance": -0.0,
+    "orbit_degrees": 0.0,
+    "strip_x_1_60_120_180_240": [
+      -3.4,
+      -1.825,
+      -0.2233,
+      1.3783,
+      2.98
+    ],
+    "edge_margin": null,
+    "dependencies": [],
+    "output": "//../04_render/SH050/"
+  },
+  {
+    "shot": "SH060",
+    "objects": 159,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera",
+    "unique_camera_matrices": 193,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      0.05999999865889549,
+      0.06094594672322273
+    ],
+    "lid_peak_offset": 0,
+    "lid_return": -0.0,
+    "min_gold_clearance": -0.0,
+    "orbit_degrees": 0.0,
+    "strip_x_1_60_120_180_240": [
+      -2.97,
+      -1.1047,
+      0.7921,
+      2.689,
+      3.1
+    ],
+    "edge_margin": 0.10788,
+    "dependencies": [],
+    "output": "//../04_render/SH060/"
+  },
+  {
+    "timeline": "PineMist_60s",
+    "strips": 8,
+    "frames": 1440,
+    "missing_files": 0
+  },
+  {
+    "timeline": "PineMist_PNG_Master",
+    "strips": 8,
+    "frames": 1440,
+    "missing_files": 0
+  }
+]

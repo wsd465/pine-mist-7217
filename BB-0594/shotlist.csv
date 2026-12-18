@@ -1,0 +1,7 @@
+﻿shot,title,frame_start,frame_end,timecode,duration_seconds,project,render_dir
+SH010,Orbit,1,240,00:00-10:00,10,01_project/SH010.blend,04_render/SH010/
+SH020,Paper and fold,241,480,10:00-20:00,10,01_project/SH020.blend,04_render/SH020/
+SH030,Gilded veins,481,720,20:00-30:00,10,01_project/SH030.blend,04_render/SH030/
+SH040,Vermilion seal,721,960,30:00-40:00,10,01_project/SH040.blend,04_render/SH040/
+SH050,The reveal,961,1200,40:00-50:00,10,01_project/SH050.blend,04_render/SH050/
+SH060,Stillness,1201,1440,50:00-60:00,10,01_project/SH060.blend,04_render/SH060/

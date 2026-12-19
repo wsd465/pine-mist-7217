@@ -1,7 +1,7 @@
-﻿shot,title,frame_start,frame_end,timecode,duration_seconds,project,render_dir
-SH010,Orbit,1,240,00:00-10:00,10,01_project/SH010.blend,04_render/SH010/
-SH020,Paper and fold,241,480,10:00-20:00,10,01_project/SH020.blend,04_render/SH020/
-SH030,Gilded veins,481,720,20:00-30:00,10,01_project/SH030.blend,04_render/SH030/
-SH040,Vermilion seal,721,960,30:00-40:00,10,01_project/SH040.blend,04_render/SH040/
-SH050,The reveal,961,1200,40:00-50:00,10,01_project/SH050.blend,04_render/SH050/
-SH060,Stillness,1201,1440,50:00-60:00,10,01_project/SH060.blend,04_render/SH060/
+﻿镜号,镜头内容,总起帧,总尾帧,起点秒,终点秒（不含）,镜内帧,工程,图序,预览,联系表
+SH010,斜俯环绕一周，窄光横扫盒面,1,240,0,10,1–240,01_project/SH010.blend,04_render/SH010/,08_preview/SH010_review.mp4,08_preview/SH010_contact.jpg
+SH020,沿盒角和纸面折边向右推进,241,480,10,20,1–240,01_project/SH020.blend,04_render/SH020/,08_preview/SH020_review.mp4,08_preview/SH020_contact.jpg
+SH030,贴近烫金茶叶，沿主脉向叶尖移动,481,720,20,30,1–240,01_project/SH030.blend,04_render/SH030/,08_preview/SH030_review.mp4,08_preview/SH030_contact.jpg
+SH040,围绕朱红腰封转到背面,721,960,30,40,1–240,01_project/SH040.blend,04_render/SH040/,08_preview/SH040_review.mp4,08_preview/SH040_contact.jpg
+SH050,低机位沿金线横移，盒盖微启后落稳,961,1200,40,50,1–240,01_project/SH050.blend,04_render/SH050/,08_preview/SH050_review.mp4,08_preview/SH050_contact.jpg
+SH060,拉回完整礼盒，最后两秒停在前侧三分之四视角,1201,1440,50,60,1–240,01_project/SH060.blend,04_render/SH060/,08_preview/SH060_review.mp4,08_preview/SH060_contact.jpg

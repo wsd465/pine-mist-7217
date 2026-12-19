@@ -1,0 +1,29 @@
+{
+  "index": "4e8be80557b4e6478b3d5c0ec4ce03eec7b593be6f52ede64ed457a5f2837fb8",
+  "script": "f3919485b4381b4697848c385418fca0a7c567e11a6cf1fc30ebb39df3961324",
+  "volumes": 19,
+  "parts": 646,
+  "project_files": 1507,
+  "verification": [
+    "ZIP SHA256 OK PineMist_Main.zip\n",
+    "ZIP SHA256 OK PineMist_SH010_0001-0080.zip\n",
+    "ZIP SHA256 OK PineMist_SH010_0081-0160.zip\n",
+    "ZIP SHA256 OK PineMist_SH010_0161-0240.zip\n",
+    "ZIP SHA256 OK PineMist_SH020_0001-0080.zip\n",
+    "ZIP SHA256 OK PineMist_SH020_0081-0160.zip\n",
+    "ZIP SHA256 OK PineMist_SH020_0161-0240.zip\n",
+    "ZIP SHA256 OK PineMist_SH030_0001-0080.zip\n",
+    "ZIP SHA256 OK PineMist_SH030_0081-0160.zip\n",
+    "ZIP SHA256 OK PineMist_SH030_0161-0240.zip\n",
+    "ZIP SHA256 OK PineMist_SH040_0001-0080.zip\n",
+    "ZIP SHA256 OK PineMist_SH040_0081-0160.zip\n",
+    "ZIP SHA256 OK PineMist_SH040_0161-0240.zip\n",
+    "ZIP SHA256 OK PineMist_SH050_0001-0080.zip\n",
+    "ZIP SHA256 OK PineMist_SH050_0081-0160.zip\n",
+    "ZIP SHA256 OK PineMist_SH050_0161-0240.zip\n",
+    "ZIP SHA256 OK PineMist_SH060_0001-0080.zip\n",
+    "ZIP SHA256 OK PineMist_SH060_0081-0160.zip\n",
+    "ZIP SHA256 OK PineMist_SH060_0161-0240.zip\n",
+    "SHA256 OK 1506 files + SHA256SUMS.txt / 6 shots / 1440 frames\n"
+  ]
+}
